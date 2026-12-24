@@ -34,8 +34,8 @@ Aturan praktisnya: simpan di secure storage hanya data yang rahasia, sisanya cuk
 Prasyarat: Flutter SDK 3.41+ dan emulator atau perangkat.
 
 ```bash
-git clone https://github.com/aamfahrur/flutter_secure_storage.git
-cd flutter_secure_storage
+git clone https://github.com/aamfahrur/flutter-secure-storage.git
+cd flutter-secure-storage
 flutter pub get
 flutter run
 ```
